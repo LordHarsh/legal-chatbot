@@ -1,0 +1,5 @@
+{
+  "name": "LegalAI: Indian Case Law Assistant",
+  "description": "An AI-powered agent for lawyers to get insights on Indian case law, grounded in information from Google Search and the National Crime Investigation Bureau (NCIB).",
+  "requestFramePermissions": []
+}
